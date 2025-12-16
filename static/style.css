@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+
+    /* Background house image */
+    background: url("https://tse3.mm.bing.net/th/id/OIP.PUuevUFoxDO5lRMcQBdQnAHaE8?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3")
+                no-repeat center center/cover;
+}
+
+/* Dark shadow overlay */
+.overlay {
+    background: rgba(0, 0, 0, 0.55);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Form (not a card) */
+.form-area {
+    width: 420px;
+    color: white;
+}
+
+h2 {
+    text-align: center;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: none;
+}
+
+input, select {
+    background: rgba(255, 255, 255, 0.9);
+}
+
+button {
+    background: #4CAF50;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #43a047;
+}
+
+.prediction {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+footer {
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    color: #ddd;
+    font-size: 13px;
+}

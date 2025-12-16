@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Housing Price Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="overlay">
+    <div class="form-area">
+
+        <h2>🏠 Housing Price Prediction</h2>
+
+        <form method="POST">
+            <input name="longitude" placeholder="Longitude" required>
+            <input name="latitude" placeholder="Latitude" required>
+            <input name="housing_median_age" placeholder="Housing Median Age" required>
+            <input name="total_rooms" placeholder="Total Rooms" required>
+            <input name="total_bedrooms" placeholder="Total Bedrooms" required>
+            <input name="population" placeholder="Population" required>
+            <input name="households" placeholder="Households" required>
+            <input name="median_income" placeholder="Median Income" required>
+
+            <select name="ocean_proximity" required>
+                <option value="NEAR BAY">NEAR BAY</option>
+                <option value="<1H OCEAN">&lt;1H OCEAN</option>
+                <option value="INLAND">INLAND</option>
+                <option value="NEAR OCEAN">NEAR OCEAN</option>
+                <option value="ISLAND">ISLAND</option>
+            </select>
+
+            <button type="submit">Predict</button>
+        </form>
+
+        {% if prediction %}
+            <p class="prediction">Predicted House Value: ${{ prediction | round(2) }}</p>
+        {% endif %}
+
+    </div>
+</div>
+
+<footer>
+    Developed by <b>Shalu Chaudhary</b>
+</footer>
+
+</body>
+</html>
